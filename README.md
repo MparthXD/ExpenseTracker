@@ -80,3 +80,12 @@ npm install
 npx expo start
 
 
+🚀 Deployment
+
+The app is deployed using Expo.
+Backend runs on Appwrite Cloud.
+
+
+
+
+
